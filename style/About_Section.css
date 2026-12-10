@@ -152,7 +152,7 @@
 }
 
 .intro-note h2 { margin: 0 0 16px; font-family: "VT323", monospace; font-size: clamp(2rem, 4vw, 3rem); line-height: .9; }
-.intro-note p:not(.note-tape) { font-size: .8rem; line-height: 1.7; }
+.intro-note p:not(.note-tape) { font-size: 1rem; line-height: 1.65; }
 
 .mini-window {
   grid-column: 3;
