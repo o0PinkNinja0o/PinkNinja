@@ -65,6 +65,7 @@ h1 em { color: var(--red); font-style: normal; }
 .button-copy { z-index: 1; display: flex; flex: 1; flex-direction: column; gap: 8px; }
 .button-copy strong { font-family: "Bowlby One SC", Impact, sans-serif; font-size: clamp(1.4rem, 3.4vw, 2.5rem); font-weight: 400; line-height: 1; }
 .button-copy small { font-size: 0.72rem; letter-spacing: 0.05em; }
+.button-copy .experience-kicker { margin-bottom: -4px; font-size: 0.62rem; letter-spacing: 0.12em; text-transform: uppercase; }
 .button-arrow { z-index: 1; font-size: 2rem; }
 .vault-footer { display: flex; justify-content: space-between; gap: 18px; padding: 0 0 38px; color: var(--teal); }
 

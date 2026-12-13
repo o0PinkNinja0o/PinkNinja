@@ -19,7 +19,7 @@
       <div class="title-copy">
         <p class="eyebrow"><span lang="ja">ビジュアル・ヴォルト</span> / VISUAL VAULT</p>
         <h1>Other Characters</h1>
-        <p class="subtitle">a little archive for all the lovely faces who wandered in</p>
+        <p class="subtitle">a little archive for all the characters who are not mine</p>
       </div>
       <span class="title-japanese" lang="ja" aria-hidden="true">その他のキャラクター</span>
     </div>
@@ -45,8 +45,7 @@
             <span class="drawer-number">01 <small>/ 01</small></span>
             <span class="button-copy">
               <span class="button-kicker"><span lang="ja">特別コレクション</span> / SPECIAL COLLECTION</span>
-              <strong>ARTFIGHT <em>DRAWINGS</em></strong>
-              <small><span lang="ja">攻撃・贈り物・交流の記録</span> / attacks, gifts &amp; lovely little encounters</small>
+              <strong>ARTFIGHT WORKS</strong>
             </span>
             <span class="button-arrow" aria-hidden="true">＋</span>
           </summary>
@@ -116,7 +115,7 @@
                   <button class="artfight-preview warning-tag" type="button" data-caption="Pinchie 1st" data-warning-label="GORE WARNING"><img src="../images/visual_vault/other_characters/artfight/2025/Pinchie_1st.png" alt="Artfight drawing of Pinchie" loading="lazy" /></button>
                   <figcaption>
                     Pinchie 1st
-                    <button class="artfight-info" type="button" data-info-title="Pinchie" data-info-year="2025" data-info-order="1st" aria-label="View information for Pinchie"><span>INFO +</span><b>01</b><i aria-hidden="true">↗</i></button>
+                    <button class="artfight-info" type="button" data-info-title="Pinchie" data-info-year="2025" data-info-order="1st" data-info-medium="Adobe Fresco" data-info-date="29 July 2025" data-info-note="Drawing of &lt;a href=&quot;https://artfight.net/~cemetery-teeth&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;cemetery-teeth&lt;/a&gt;'s sona: &lt;a href=&quot;https://artfight.net/character/9861042.pinch-sona&quot; target=&quot;_blank&quot; rel=&quot;noopener noreferrer&quot;&gt;Pinch&lt;/a&gt;.&lt;br&gt;&lt;br&gt;This was the first time I drew a large amount of gore and blood, giving me a lot of experience and encouraging me to continue drawing gore." aria-label="View information for Pinchie"><span>INFO +</span><b>01</b><i aria-hidden="true">↗</i></button>
                   </figcaption>
                 </figure>
               </div>
@@ -170,8 +169,9 @@
           panel.innerHTML = '<p class="artfight-info-kicker">ARTFIGHT DRAWING FILE</p>' +
             '<h4>' + button.dataset.infoTitle + '</h4>' +
             '<dl><div><dt>Year</dt><dd>' + button.dataset.infoYear + '</dd></div>' +
-            '<div><dt>Drawing</dt><dd>' + button.dataset.infoOrder + '</dd></div></dl>' +
-            '<p class="artfight-info-note">Additional details can be added here for this drawing.</p>'; 
+            '<div><dt>Medium</dt><dd>' + (button.dataset.infoMedium || 'Not recorded') + '</dd></div>' +
+            '<div><dt>Date submitted</dt><dd>' + (button.dataset.infoDate || 'Not recorded') + '</dd></div></dl>' +
+            '<p class="artfight-info-note">' + (button.dataset.infoNote || 'Additional details can be added here for this drawing.') + '</p>';
           figure.appendChild(panel);
         }
         const willOpen = panel.hidden;

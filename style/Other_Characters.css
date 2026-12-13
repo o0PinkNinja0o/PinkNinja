@@ -288,10 +288,18 @@ h1 {
 .artfight-info-panel h4 { margin: 8px 0 14px; font-size: 1.35rem; }
 .artfight-info-kicker { margin: 0; color: var(--rose); font: 0.62rem "DM Mono", monospace; letter-spacing: 0.15em; }
 .artfight-info-panel dl { margin: 0; border-block: 1px solid var(--line); }
-.artfight-info-panel dl div { display: grid; grid-template-columns: 90px 1fr; padding: 9px 0; }
+.artfight-info-panel dl div { display: grid; grid-template-columns: 110px 1fr; padding: 9px 0; }
 .artfight-info-panel dt { color: var(--rose); font: 0.62rem "DM Mono", monospace; letter-spacing: 0.1em; text-transform: uppercase; }
 .artfight-info-panel dd { margin: 0; }
-.artfight-info-note { margin: 18px 0 0; color: var(--muted); font-style: italic; }
+.artfight-info-note {
+  margin: 18px 0 0;
+  color: var(--paper);
+  font-size: 0.95rem;
+  font-style: normal;
+  font-weight: 700;
+  line-height: 1.6;
+}
+.artfight-info-note a { color: var(--rose); text-decoration: underline; text-underline-offset: 3px; }
 .artfight-info.open i { transform: rotate(180deg); }
 @keyframes artfight-info-open {
   from { opacity: 0; transform: translateY(-8px); }
