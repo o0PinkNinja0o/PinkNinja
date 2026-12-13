@@ -130,6 +130,23 @@ h1 {
   box-shadow: 6px 6px 0 rgba(112, 37, 63, 0.38);
 }
 
+.fanart-drawer .artfight-button {
+  background:
+    linear-gradient(105deg, rgba(151, 76, 95, 0.82), rgba(112, 37, 63, 0.82) 76%);
+}
+
+.fanart-drawer .artfight-button::before { content: "✿"; }
+.fanart-drawer .artfight-button::after { content: "○"; }
+
+.random-drawer .artfight-button {
+  background:
+    linear-gradient(105deg, rgba(112, 37, 63, 0.93), rgba(36, 27, 35, 0.94) 76%),
+    var(--wine);
+}
+
+.random-drawer .artfight-button::before { content: "♡"; }
+.random-drawer .artfight-button::after { content: "✦"; }
+
 .artfight-button {
   position: relative;
   isolation: isolate;
