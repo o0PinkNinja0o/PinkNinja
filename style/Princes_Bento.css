@@ -343,7 +343,18 @@ h1 {
 
 .gallery-ornament { color: var(--ember); font-size: 1.15rem; }
 .gallery-label { margin: 0 0 6px; color: var(--gold); font-size: 0.62rem; text-align: center; }
-.gallery-description { max-width: 54ch; margin: 0 0 4px; color: var(--smoke); font-size: 1rem; font-style: italic; line-height: 1.5; text-align: center; }
+.gallery-description,
+.artfight-gallery > p:not(.gallery-label) {
+  width: min(100%, 65ch);
+  margin: 0;
+  color: var(--ivory);
+  font-family: Georgia, "Times New Roman", serif;
+  font-size: 1rem;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 1.55;
+  text-align: center;
+}
 .artfight-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 230px), 1fr)); gap: 18px; width: 100%; }
 .artfight-drawing { min-width: 0; margin: 0; padding: 10px; border: 1px solid rgba(215, 179, 106, 0.48); background: rgba(42, 16, 25, 0.7); }
 
