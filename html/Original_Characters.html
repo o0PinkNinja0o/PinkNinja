@@ -90,7 +90,8 @@
             <summary><span>05</span><strong>Toon (Dandy's World)</strong><b>+</b></summary>
             <p class="persona-credit">Original fan persona | Dandy's World (Game by BlushCrunch Studios)</p>
             <div class="picture-grid persona-grid">
-              <button class="picture-slot lightbox-trigger" type="button" data-image="../images/visual_vault/orig_characters/personas_1/toon_dandyworld_5/1st.png" data-caption="Toon (Dandy's World) // 01" aria-label="Open Toon (Dandy's World) // 01"><img src="../images/visual_vault/orig_characters/personas_1/toon_dandyworld_5/1st.png" alt="Toon from Dandy's World concept 1" /><span>Toon (Dandy's World) // 01</span></button>
+              <button class="picture-slot lightbox-trigger warning-tag" type="button" data-image="../images/visual_vault/orig_characters/personas_1/toon_dandyworld_5/1st.png" data-caption="Toon (Dandy's World) // 01" data-warning-label="BODY HORROR WARNING" aria-label="Open Toon (Dandy's World) // 01 with body horror warning"><img src="../images/visual_vault/orig_characters/personas_1/toon_dandyworld_5/1st.png" alt="Toon from Dandy's World concept 1" /><span>Toon (Dandy's World) // 01</span></button>
+              <button class="picture-slot lightbox-trigger" type="button" data-image="../images/visual_vault/orig_characters/personas_1/toon_dandyworld_5/2nd.png" data-caption="Toon (Dandy's World) // 02" aria-label="Open Toon (Dandy's World) // 02"><img src="../images/visual_vault/orig_characters/personas_1/toon_dandyworld_5/2nd.png" alt="Toon from Dandy's World concept 2" /><span>Toon (Dandy's World) // 02</span></button>
             </div>
           </details>
 
@@ -405,7 +406,7 @@
 
     triggers.forEach((trigger) => {
       trigger.addEventListener('click', () => {
-        openLightbox(trigger.dataset.image, trigger.dataset.caption, trigger.dataset.warning || '');
+        openLightbox(trigger.dataset.image, trigger.dataset.caption, trigger.dataset.warningLabel || '');
       });
     });
 
