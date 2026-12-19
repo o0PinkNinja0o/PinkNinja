@@ -27,6 +27,63 @@ body {
   background-size: auto, 6px 6px, auto;
 }
 
+.spear-rain {
+  position: fixed;
+  inset: 0;
+  z-index: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.falling-spear {
+  position: absolute;
+  top: -12vh;
+  left: 8%;
+  width: 3px;
+  height: 48px;
+  opacity: 0;
+  background: linear-gradient(90deg, transparent, rgba(233, 166, 188, 0.75), transparent);
+  filter: drop-shadow(0 0 4px rgba(233, 166, 188, 0.35));
+  animation: spear-fall 10s linear infinite;
+}
+
+.falling-spear::before {
+  position: absolute;
+  right: -3px;
+  bottom: -7px;
+  left: -3px;
+  height: 11px;
+  content: "";
+  background: rgba(233, 166, 188, 0.82);
+  clip-path: polygon(50% 100%, 0 0, 100% 0);
+}
+
+.falling-spear::after {
+  position: absolute;
+  right: -4px;
+  bottom: 8px;
+  left: -4px;
+  height: 2px;
+  content: "";
+  background: rgba(233, 166, 188, 0.62);
+}
+
+.falling-spear:nth-child(2) { left: 19%; animation-delay: -7s; animation-duration: 12s; }
+.falling-spear:nth-child(3) { left: 31%; animation-delay: -3s; animation-duration: 9s; }
+.falling-spear:nth-child(4) { left: 43%; animation-delay: -9s; animation-duration: 13s; }
+.falling-spear:nth-child(5) { left: 56%; animation-delay: -5s; animation-duration: 11s; }
+.falling-spear:nth-child(6) { left: 67%; animation-delay: -1s; animation-duration: 8s; }
+.falling-spear:nth-child(7) { left: 76%; animation-delay: -8s; animation-duration: 12s; }
+.falling-spear:nth-child(8) { left: 84%; animation-delay: -4s; animation-duration: 10s; }
+.falling-spear:nth-child(9) { left: 92%; animation-delay: -6s; animation-duration: 14s; }
+.falling-spear:nth-child(10) { left: 26%; animation-delay: -11s; animation-duration: 15s; }
+
+@keyframes spear-fall {
+  0% { opacity: 0; transform: translate3d(0, 0, 0) rotate(8deg); }
+  12%, 82% { opacity: 0.42; }
+  100% { opacity: 0; transform: translate3d(32px, 125vh, 0) rotate(8deg); }
+}
+
 body::before {
   position: fixed;
   inset: 10px;
@@ -48,6 +105,7 @@ body::before {
 .character-main,
 .character-footer {
   position: relative;
+  z-index: 1;
   width: min(980px, calc(100% - 84px));
   margin-inline: auto;
 }
@@ -421,4 +479,6 @@ h1 {
   *,
   *::before,
   *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; }
+
+  .falling-spear { animation: none; display: none; }
 }
